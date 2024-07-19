@@ -1,0 +1,167 @@
+{
+    "label": "PanelBiotox",
+    "length": 40499,
+    "genes": {
+        "pagA": {
+            "start": 1,
+            "end": 2550,
+            "strand": 1,
+            "refs": "pagA",
+            "amplis": "Bant_pagA_a,Bant_pagA_b,Bant_pagA_c"
+        },
+        "capC": {
+            "start": 2551,
+            "end": 5795,
+            "strand": 1,
+            "refs": "capC",
+            "amplis": "Bant_capC_a,Bant_capC_b,Bant_capC_c"
+        },
+        "Ba813": {
+            "start": 5796,
+            "end": 6073,
+            "strand": 1,
+            "refs": "Ba813",
+            "amplis": "Bant_Ba813"
+        },
+        "caf1": {
+            "start": 6074,
+            "end": 11324,
+            "strand": 1,
+            "refs": "caf1",
+            "amplis": "Yep_caf1_a,Yep_caf1_b,Yep_caf1_c"
+        },
+        "pla": {
+            "start": 11325,
+            "end": 12778,
+            "strand": 1,
+            "refs": "pla",
+            "amplis": "Yep_pla_a,Yep_pla_b,Yep_pla_c"
+        },
+        "opgG": {
+            "start": 12779,
+            "end": 14878,
+            "strand": 1,
+            "refs": "opgG",
+            "amplis": "Yps_opgG_a,Yps_opgG_b,Yps_opgG_c"
+        },
+        "ypo": {
+            "start": 14879,
+            "end": 16187,
+            "strand": 1,
+            "refs": "ypo",
+            "amplis": "Ype_ypo_a,Ype_ypo_b"
+        },
+        "YadA": {
+            "start": 16188,
+            "end": 18739,
+            "strand": 1,
+            "refs": "YadA",
+            "amplis": "Yent_YadA_a,Yent_YadA_b"
+        },
+        "ail": {
+            "start": 18740,
+            "end": 20213,
+            "strand": 1,
+            "refs": "ail",
+            "amplis": "ail_a,ail_b"
+        },
+        "inv": {
+            "start": 20214,
+            "end": 24152,
+            "strand": 1,
+            "refs": "inv",
+            "amplis": "Ypstub_inv1_a,Ypstub_inv1_b"
+        },
+        "fopA": {
+            "start": 24153,
+            "end": 25332,
+            "strand": 1,
+            "refs": "fopA",
+            "amplis": "Ft_fopA_a,Ft_fopA_b"
+        },
+        "tul4": {
+            "start": 25333,
+            "end": 26566,
+            "strand": 1,
+            "refs": "tul4",
+            "amplis": "Ft_tul4_a,Ft_tul4_b"
+        },
+        "23kDa": {
+            "start": 26567,
+            "end": 27773,
+            "strand": 1,
+            "refs": "23kDa",
+            "amplis": "Ft_23kDa_a,Ft_23kDa_b"
+        },
+        "bcsp31": {
+            "start": 27774,
+            "end": 29591,
+            "strand": 1,
+            "refs": "bcsp31",
+            "amplis": "Bru_Bcsp31_a,Bru_Bcsp31_b"
+        },
+        "IS711": {
+            "start": 29592,
+            "end": 30434,
+            "strand": 1,
+            "refs": "IS711",
+            "amplis": "Bru_IS711"
+        },
+        "alkB": {
+            "start": 30435,
+            "end": 32938,
+            "strand": 1,
+            "refs": "alkB",
+            "amplis": "Bab_alkB_a,Bab_alkB_b,Bab_alkB_c"
+        },
+        "BMEI1162": {
+            "start": 32939,
+            "end": 33449,
+            "strand": 1,
+            "refs": "BMEI1162",
+            "amplis": "Bmeli_BMEI1162"
+        },
+        "orf2": {
+            "start": 33450,
+            "end": 34651,
+            "strand": 1,
+            "refs": "orf2",
+            "amplis": "Bur_pseu_orf2_a,Bur_pseu_orf2_b"
+        },
+        "orf13": {
+            "start": 34652,
+            "end": 35306,
+            "strand": 1,
+            "refs": "orf13",
+            "amplis": "Burps_m_orf13"
+        },
+        "orf11": {
+            "start": 35307,
+            "end": 36887,
+            "strand": 1,
+            "refs": "orf11",
+            "amplis": "Bur_ps_orf11_a,Bur_ps_orf11_b,Bur_ps_orf11_c"
+        },
+        "flip": {
+            "start": 36888,
+            "end": 37825,
+            "strand": 1,
+            "refs": "flip",
+            "amplis": "Bur_mal_flip_a"
+        },
+        "fliC1": {
+            "start": 37826,
+            "end": 39131,
+            "strand": 1,
+            "refs": "fliC1",
+            "amplis": "Bur_p-m_fliC_a"
+        },
+        "fliC2": {
+            "start": 39132,
+            "end": 40499,
+            "strand": 1,
+            "refs": "fliC2",
+            "amplis": "Bur_p-m_fliC_b"
+        }
+    }
+}
