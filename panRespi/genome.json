@@ -1,6 +1,6 @@
 {
-    "label": "new Respi",
-    "length": 73450,
+    "label": "PanelRespi",
+    "length": 87186,
     "genes": {
         "Bordetella": {
             "start": 1,
@@ -95,20 +95,20 @@
         },
         "HKU1": {
             "start": 14178,
-            "end": 15298,
+            "end": 15409,
             "strand": 1,
             "refs": "HKU1",
             "amplis": "HKU1"
         },
         "NL63": {
-            "start": 15299,
-            "end": 16618,
+            "start": 15410,
+            "end": 16530,
             "strand": 1,
             "refs": "NL63",
             "amplis": "NL63"
         },
         "OC43": {
-            "start": 16619,
+            "start": 16531,
             "end": 17850,
             "strand": 1,
             "refs": "OC43",
@@ -149,107 +149,184 @@
             "refs": "Syncytial",
             "amplis": "Syncytial"
         },
-        "Influ_C": {
+        "Influenza_A1": {
             "start": 24022,
-            "end": 25466,
+            "end": 25004,
+            "strand": 1,
+            "refs": "Influenza_A1",
+            "amplis": "Influenza_A1"
+        },
+        "Influenza_A2": {
+            "start": 25005,
+            "end": 25895,
+            "strand": 1,
+            "refs": "Influenza_A2",
+            "amplis": "Influenza_A2"
+        },
+        "Influenza_A3": {
+            "start": 25896,
+            "end": 27349,
+            "strand": 1,
+            "refs": "Influenza_A3",
+            "amplis": "Influenza_A3"
+        },
+        "Influenza_A4": {
+            "start": 27350,
+            "end": 28760,
+            "strand": 1,
+            "refs": "Influenza_A4",
+            "amplis": "Influenza_A4"
+        },
+        "Influenza_A5": {
+            "start": 28761,
+            "end": 30171,
+            "strand": 1,
+            "refs": "Influenza_A5",
+            "amplis": "Influenza_A5"
+        },
+        "Influenza_A6": {
+            "start": 30172,
+            "end": 31638,
+            "strand": 1,
+            "refs": "Influenza_A6",
+            "amplis": "Influenza_A6"
+        },
+        "Influenza_A7": {
+            "start": 31639,
+            "end": 33049,
+            "strand": 1,
+            "refs": "Influenza_A7",
+            "amplis": "Influenza_A7"
+        },
+        "Influenza_B71-73": {
+            "start": 33050,
+            "end": 34306,
+            "strand": 1,
+            "refs": "Influenza_B71-73",
+            "amplis": "Influenza_B71-73"
+        },
+        "Influenza_B72-74": {
+            "start": 34307,
+            "end": 35526,
+            "strand": 1,
+            "refs": "Influenza_B72-74",
+            "amplis": "Influenza_B72-74"
+        },
+        "Influenza_B75-76": {
+            "start": 35527,
+            "end": 36687,
+            "strand": 1,
+            "refs": "Influenza_B75-76",
+            "amplis": "Influenza_B75-76"
+        },
+        "Influenza_B77-78": {
+            "start": 36688,
+            "end": 37848,
+            "strand": 1,
+            "refs": "Influenza_B77-78",
+            "amplis": "Influenza_B77-78"
+        },
+        "Influ_C": {
+            "start": 37849,
+            "end": 39293,
             "strand": 1,
             "refs": "Influ_C",
             "amplis": "Influ_C"
         },
         "Legionella": {
-            "start": 25467,
-            "end": 26946,
+            "start": 39294,
+            "end": 40773,
             "strand": 1,
             "refs": "Legionella",
             "amplis": "Legionella"
         },
         "Measles": {
-            "start": 26947,
-            "end": 28287,
+            "start": 40774,
+            "end": 42114,
             "strand": 1,
             "refs": "Measles",
             "amplis": "Measles"
         },
         "MERS": {
-            "start": 28288,
-            "end": 29901,
+            "start": 42115,
+            "end": 43728,
             "strand": 1,
             "refs": "MERS",
             "amplis": "MERS"
         },
         "Mumps": {
-            "start": 29902,
-            "end": 31156,
+            "start": 43729,
+            "end": 44983,
             "strand": 1,
             "refs": "Mumps",
             "amplis": "Mumps"
         },
         "Mycoplasma": {
-            "start": 31157,
-            "end": 32701,
+            "start": 44984,
+            "end": 46528,
             "strand": 1,
             "refs": "Mycoplasma",
             "amplis": "Mycoplasma"
         },
         "Nipah": {
-            "start": 32702,
-            "end": 34187,
+            "start": 46529,
+            "end": 48014,
             "strand": 1,
             "refs": "Nipah",
             "amplis": "Nipah"
         },
         "Respiro1": {
-            "start": 34188,
-            "end": 35689,
+            "start": 48015,
+            "end": 49516,
             "strand": 1,
             "refs": "Respiro1",
             "amplis": "Respiro1"
         },
         "Respiro2": {
-            "start": 35690,
-            "end": 37063,
+            "start": 49517,
+            "end": 50870,
             "strand": 1,
             "refs": "Respiro2",
             "amplis": "Respiro2"
         },
         "Respiro3": {
-            "start": 37064,
-            "end": 38508,
+            "start": 50871,
+            "end": 52244,
             "strand": 1,
             "refs": "Respiro3",
             "amplis": "Respiro3"
         },
         "Respiro4": {
-            "start": 38509,
-            "end": 39970,
+            "start": 52245,
+            "end": 53706,
             "strand": 1,
             "refs": "Respiro4",
             "amplis": "Respiro4"
         },
         "Rhino": {
-            "start": 39971,
-            "end": 40953,
+            "start": 53707,
+            "end": 54689,
             "strand": 1,
             "refs": "Rhino",
             "amplis": "Rhino"
         },
         "SARS-cov2": {
-            "start": 40954,
-            "end": 70724,
+            "start": 54690,
+            "end": 84460,
             "strand": 1,
             "refs": "SARS-cov2",
             "amplis": "SARS-cov2a,SARS-cov2b,SARS-cov2c"
         },
         "Strepto": {
-            "start": 70725,
-            "end": 72110,
+            "start": 84461,
+            "end": 85846,
             "strand": 1,
             "refs": "Strepto",
             "amplis": "Strepto"
         },
         "Varizella": {
-            "start": 72111,
-            "end": 73450,
+            "start": 85847,
+            "end": 87186,
             "strand": 1,
             "refs": "Varizella",
             "amplis": "Varizella"
