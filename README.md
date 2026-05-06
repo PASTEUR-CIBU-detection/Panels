@@ -11,5 +11,4 @@
 - [ ] [panel VHF](url)
 - [ ] [panel Respi](url)
 - [ ] [panel Pox](url)
-- [ ] [panel Biotox](url)
 
